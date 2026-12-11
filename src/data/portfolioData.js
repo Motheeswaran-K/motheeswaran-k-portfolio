@@ -18,7 +18,7 @@ export const portfolioData = {
       "Project Manager",
     ],
     // Replace `/assets/profile-placeholder.svg` with `/assets/your-photo.jpg` anytime!
-    photoUrl: "/public/assets/profile.jpg",
+    photoUrl: "/assets/profile.jpg",
     photoAlt: "Motheeswaran K — AI Engineer",
     socials: {
       github: "https://github.com/Motheeswaran-K",
@@ -74,7 +74,7 @@ export const portfolioData = {
         "“Insufficient evidence” handling",
         "Evaluation set and answer-quality metrics",
       ],
-      image: "/assets/project-placeholder.svg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -99,7 +99,7 @@ export const portfolioData = {
         "Customer segmentation",
         "Optional forecasting and A/B test analysis",
       ],
-      image: "/assets/project-placeholder.svg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -124,7 +124,7 @@ export const portfolioData = {
         "Retry and failure handling",
         "Pipeline logs and documentation",
       ],
-      image: "/assets/project-placeholder.svg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -149,7 +149,7 @@ export const portfolioData = {
         "Model explainability",
         "Prediction API",
       ],
-      image: "/assets/project-placeholder.svg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -174,7 +174,7 @@ export const portfolioData = {
         "Database migrations",
         "API documentation and automated tests",
       ],
-      image: "/assets/project-placeholder.svg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -199,7 +199,7 @@ export const portfolioData = {
         "RAID log (Risks, Assumptions, Issues, Dependencies)",
         "Stakeholder communication plan & KPI dashboard",
       ],
-      image: "/assets/project-placeholder.svg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
