@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#04060e"/>
+  <circle cx="950" cy="140" r="260" fill="#38bdf8" opacity="0.12"/>
+  <circle cx="250" cy="520" r="240" fill="#818cf8" opacity="0.12"/>
+  <text x="90" y="250" font-family="sans-serif" font-size="24" font-weight="bold" fill="#38bdf8">AI &amp; DATA SCIENCE PORTFOLIO</text>
+  <text x="90" y="330" font-family="sans-serif" font-size="68" font-weight="bold" fill="#ffffff">Motheeswaran K</text>
+  <text x="90" y="395" font-family="sans-serif" font-size="30" fill="#cbd5e1">Turning data and ideas into intelligent, practical solutions.</text>
+</svg>
