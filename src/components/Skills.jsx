@@ -8,9 +8,6 @@ export default function Skills({ skillCategories }) {
     <section id="skills" className="py-20 border-t border-slate-800/60">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-12">
-          <p className="font-mono text-xs uppercase tracking-widest text-sky-400 mb-2">
-            03 // Technical & Delivery Capabilities
-          </p>
           <h2 className="text-3xl sm:text-4xl font-bold text-white">Skills & Tooling</h2>
         </div>
 
