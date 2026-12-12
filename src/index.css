@@ -2,10 +2,31 @@
 @tailwind components;
 @tailwind utilities;
 
+:root,
+html.dark {
+  --bg-page: #04060e;
+  --surface-glass: rgba(15, 22, 43, 0.55);
+  --border-glass: rgba(148, 163, 184, 0.12);
+  --border-hover: rgba(56, 189, 248, 0.35);
+  --shadow-hover: 0 12px 32px -12px rgba(56, 189, 248, 0.18);
+  --text-main: #f8fafc;
+}
+
+html.light {
+  --bg-page: #f8fafc;
+  --surface-glass: rgba(255, 255, 255, 0.88);
+  --border-glass: rgba(203, 213, 225, 0.85);
+  --border-hover: rgba(2, 132, 199, 0.45);
+  --shadow-hover: 0 12px 30px -12px rgba(2, 132, 199, 0.16);
+  --text-main: #0f172a;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #04060e;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    transition: background-color 0.25s ease, color 0.25s ease;
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -23,11 +44,19 @@
 
 /* Subtle cosmic starfield background */
 .cosmic-bg {
-  background-color: #04060e;
+  background-color: var(--bg-page);
   background-image:
     radial-gradient(ellipse 80% 50% at 50% -15%, rgba(56, 189, 248, 0.16), transparent),
     radial-gradient(ellipse 60% 45% at 85% 25%, rgba(129, 140, 248, 0.12), transparent),
     radial-gradient(ellipse 50% 40% at 15% 65%, rgba(14, 165, 233, 0.08), transparent);
+}
+
+html.light .cosmic-bg {
+  background-color: var(--bg-page);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(2, 132, 199, 0.10), transparent),
+    radial-gradient(ellipse 60% 45% at 85% 25%, rgba(79, 70, 229, 0.08), transparent),
+    radial-gradient(ellipse 50% 40% at 15% 65%, rgba(14, 165, 233, 0.06), transparent);
 }
 
 .starfield {
@@ -42,11 +71,22 @@
   background-size: 350px 250px;
 }
 
+html.light .starfield {
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, rgba(15, 23, 42, 0.07), rgba(0, 0, 0, 0)),
+    radial-gradient(1px 1px at 40px 70px, rgba(2, 132, 199, 0.12), rgba(0, 0, 0, 0)),
+    radial-gradient(1.5px 1.5px at 90px 40px, rgba(15, 23, 42, 0.06), rgba(0, 0, 0, 0)),
+    radial-gradient(1px 1px at 160px 120px, rgba(79, 70, 229, 0.10), rgba(0, 0, 0, 0)),
+    radial-gradient(1.5px 1.5px at 230px 180px, rgba(15, 23, 42, 0.06), rgba(0, 0, 0, 0)),
+    radial-gradient(1px 1px at 310px 90px, rgba(2, 132, 199, 0.10), rgba(0, 0, 0, 0));
+}
+
 .glass-panel {
-  background: rgba(15, 22, 43, 0.55);
+  background: var(--surface-glass);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(148, 163, 184, 0.12);
+  border: 1px solid var(--border-glass);
+  transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
 }
 
 .glass-panel-hover {
@@ -55,6 +95,71 @@
 
 .glass-panel-hover:hover {
   transform: translateY(-3px);
-  border-color: rgba(56, 189, 248, 0.35);
-  box-shadow: 0 12px 32px -12px rgba(56, 189, 248, 0.18);
+  border-color: var(--border-hover);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Light mode utility adjustments across Tailwind slate/white classes */
+html.light body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html.light .text-white {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-300 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-400 {
+  color: #64748b !important;
+}
+
+html.light .text-sky-400 {
+  color: #0284c7 !important;
+}
+
+html.light .text-sky-300,
+html.light .text-sky-200 {
+  color: #0369a1 !important;
+}
+
+html.light .bg-slate-950,
+html.light .bg-slate-900,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/80 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-800\/50,
+html.light .bg-slate-800\/80 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .border-slate-800,
+html.light .border-slate-800\/60,
+html.light .border-slate-800\/70,
+html.light .border-slate-800\/80,
+html.light .border-slate-700\/70,
+html.light .border-slate-700\/80 {
+  border-color: rgba(203, 213, 225, 0.85) !important;
+}
+
+html.light a.bg-sky-500,
+html.light button.bg-sky-500,
+html.light span.bg-sky-500 {
+  background-color: #0284c7 !important;
+  color: #ffffff !important;
+}
+
+html.light a.bg-sky-500:hover,
+html.light button.bg-sky-500:hover {
+  background-color: #0369a1 !important;
 }
