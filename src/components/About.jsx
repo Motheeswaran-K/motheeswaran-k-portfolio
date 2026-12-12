@@ -13,7 +13,7 @@ export default function About({ about }) {
           </h2>
         </div>
 
-        <div className="max-w-3xl space-y-5 text-slate-300 text-base sm:text-lg leading-relaxed">
+        <div className="w-full space-y-5 text-slate-300 text-base sm:text-lg leading-relaxed">
           {about.paragraphs.map((para, idx) => (
             <p key={idx}>{para}</p>
           ))}
