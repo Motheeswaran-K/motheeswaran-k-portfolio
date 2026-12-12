@@ -37,6 +37,7 @@ export const portfolioData = {
   },
 
   about: {
+    sectionTitle: "ABOUT ME",
     headline: "Curious by nature. Driven to build.",
     paragraphs: [
       "My journey in Artificial Intelligence and Data Science has shaped my interest in solving real-world problems with technology. I have explored AI/ML, data analysis, backend/API concepts, and project coordination through internships, academic work, and collaborative projects.",
