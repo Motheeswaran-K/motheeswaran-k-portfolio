@@ -44,6 +44,21 @@ export const portfolioData = {
     ],
   },
 
+    education: [
+    {
+      degree: "B.Tech — Artificial Intelligence and Data Science",
+      institution: "Kongu Engineering College",
+      location: "Perundurai, Erode",
+      period: "2022 – 2026",
+      score: "CGPA: 7.51 / 10",
+      highlights: [
+        "Focused on Artificial Intelligence, Machine Learning, Data Engineering, and Analytics.",
+        "Active in technical projects, innovation hub activities, and NCC Air Wing.",
+      ],
+    },
+  ],
+
+
   projects: [
     {
       id: "knowledgepilot",

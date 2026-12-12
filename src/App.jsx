@@ -3,6 +3,7 @@ import { portfolioData } from './data/portfolioData';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Education from './components/Education';
 import Projects from './components/Projects';
 import Skills from './components/Skills';
 import ExperienceAndCredentials from './components/ExperienceAndCredentials';
@@ -13,6 +14,7 @@ export default function App() {
     profile,
     resume,
     about,
+    education,
     projects,
     skillCategories,
     experience,
@@ -27,6 +29,7 @@ export default function App() {
       <main>
         <Hero profile={profile} resume={resume} />
         <About about={about} />
+        <Education education={education} />
         <Projects projects={projects} />
         <Skills skillCategories={skillCategories} />
         <ExperienceAndCredentials
