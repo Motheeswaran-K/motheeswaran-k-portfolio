@@ -17,7 +17,7 @@ export const portfolioData = {
       "Project Manager",
     ],
     // Replace `/assets/project-placeholder.jpg` with your profile photo path in `public/assets/`
-    photoUrl: "/assets/project-placeholder.jpg",
+    photoUrl: "/assets/profile.jpg",
     photoAlt: "Motheeswaran K",
     socials: {
       github: "https://github.com/Motheeswaran-K",
@@ -79,7 +79,7 @@ export const portfolioData = {
         "“Insufficient evidence” handling",
         "Evaluation set and answer-quality metrics",
       ],
-      image: "/assets/knowledgepilot.jpg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -104,7 +104,7 @@ export const portfolioData = {
         "Customer segmentation",
         "Optional forecasting and A/B test analysis",
       ],
-      image: "/assets/insight360.jpg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -129,7 +129,7 @@ export const portfolioData = {
         "Retry and failure handling",
         "Pipeline logs and documentation",
       ],
-      image: "/assets/streamforge.jpg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -154,7 +154,7 @@ export const portfolioData = {
         "Model explainability",
         "Prediction API",
       ],
-      image: "/assets/churnbeacon.jpg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -179,7 +179,7 @@ export const portfolioData = {
         "Database migrations",
         "API documentation and automated tests",
       ],
-      image: "/assets/taskharbor.jpg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -204,7 +204,7 @@ export const portfolioData = {
         "RAID log (Risks, Assumptions, Issues, Dependencies)",
         "Stakeholder communication plan & KPI dashboard",
       ],
-      image: "/assets/projectflow.jpg",
+      image: "/assets/project-placeholder.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
