@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowDownRight, Download, Mail, Github, Linkedin, Instagram, Sparkles } from 'lucide-react';
+import { ArrowDownRight, Download, Mail, Github, Linkedin, Instagram } from 'lucide-react';
 
 export default function Hero({ profile, resume }) {
   return (
@@ -21,10 +21,6 @@ export default function Hero({ profile, resume }) {
         <div className="grid lg:grid-cols-12 gap-12 items-center">
           {/* Left Content */}
           <div className="lg:col-span-7 space-y-6">
-            <p className="font-mono text-xs sm:text-sm tracking-widest uppercase text-sky-400 font-semibold">
-              {profile.eyebrow}
-            </p>
-
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
               {profile.mainHeadline}
             </h1>
@@ -121,35 +117,23 @@ export default function Hero({ profile, resume }) {
             </div>
           </div>
 
-          {/* Right Profile Card (Easily replaceable photo via public/assets/) */}
+          {/* Right Profile Card (Photo Only) */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="relative w-full max-w-sm">
               <div
                 aria-hidden="true"
                 className="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-sky-500/30 via-indigo-500/20 to-cyan-400/30 blur-xl opacity-75"
               />
-              <div className="relative glass-panel rounded-3xl p-5 border border-slate-700/70 shadow-2xl">
+              <div className="relative glass-panel rounded-3xl p-4 border border-slate-700/70 shadow-2xl">
                 <div className="aspect-square rounded-2xl overflow-hidden bg-slate-900/90 border border-slate-800 relative">
                   <img
                     src={profile.photoUrl}
                     alt={profile.photoAlt}
                     className="w-full h-full object-cover"
                     onError={(e) => {
-                      e.currentTarget.src = '/assets/profile-placeholder.svg';
+                      e.currentTarget.src = '/assets/project-placeholder.jpg';
                     }}
                   />
-                </div>
-                <div className="mt-4 flex items-center justify-between">
-                  <div>
-                    <h2 className="text-lg font-bold text-white">{profile.name}</h2>
-                    <p className="text-xs text-slate-400">
-                      B.Tech AI & Data Science • Kongu Engineering College
-                    </p>
-                  </div>
-                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-indigo-500/15 border border-indigo-400/25 text-indigo-300 font-mono text-xs">
-                    <Sparkles className="w-3.5 h-3.5" />
-                    2026
-                  </span>
                 </div>
               </div>
             </div>

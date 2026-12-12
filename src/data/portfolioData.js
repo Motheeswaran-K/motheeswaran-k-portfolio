@@ -5,7 +5,6 @@
 export const portfolioData = {
   profile: {
     name: "Motheeswaran K",
-    eyebrow: "AI ENGINEER",
     mainHeadline: "Engineering intelligent AI systems and scalable software solutions.",
     supportingHeadline:
       "AI & Data Science graduate exploring AI engineering, data engineering, analytics, and practical technology solutions.",
@@ -17,9 +16,9 @@ export const portfolioData = {
       "Data Analyst",
       "Project Manager",
     ],
-    // Replace `/assets/profile-placeholder.svg` with `/assets/your-photo.jpg` anytime!
-    photoUrl: "/assets/profile.jpg",
-    photoAlt: "Motheeswaran K — AI Engineer",
+    // Replace `/assets/project-placeholder.jpg` with your profile photo path in `public/assets/`
+    photoUrl: "/assets/project-placeholder.jpg",
+    photoAlt: "Motheeswaran K",
     socials: {
       github: "https://github.com/Motheeswaran-K",
       linkedin: "https://linkedin.com/in/motheeswaran-k",
@@ -32,7 +31,7 @@ export const portfolioData = {
     headline: "A concise view of my journey.",
     description:
       "Explore my resume for a summary of my education, experience, skills, projects, certifications, and achievements.",
-    // To update your resume: replace `public/assets/Motheeswaran_K_Resume.pdf` with your latest PDF!
+    // To update your resume: replace `public/assets/Motheeswaran_K_Resume.pdf` with your latest PDF
     fileUrl: "/assets/Motheeswaran_K_Resume.pdf",
     downloadFileName: "Motheeswaran_K_Resume.pdf",
   },
@@ -42,16 +41,6 @@ export const portfolioData = {
     paragraphs: [
       "My journey in Artificial Intelligence and Data Science has shaped my interest in solving real-world problems with technology. I have explored AI/ML, data analysis, backend/API concepts, and project coordination through internships, academic work, and collaborative projects.",
       "I value clear communication, structured problem-solving, continuous learning, and teamwork. I’m now focused on strengthening my hands-on portfolio and contributing to teams working on AI, data, and technology-driven products.",
-    ],
-    quickFacts: [
-      { label: "Education", value: "B.Tech — Artificial Intelligence and Data Science" },
-      { label: "Institution", value: "Kongu Engineering College, Perundurai, Erode" },
-      { label: "Graduation", value: "2026" },
-      { label: "CGPA", value: "7.51 / 10" },
-      {
-        label: "Interests",
-        value: "AI Engineering, GenAI, Data Engineering, Analytics, Project Coordination",
-      },
     ],
   },
 
@@ -74,7 +63,7 @@ export const portfolioData = {
         "“Insufficient evidence” handling",
         "Evaluation set and answer-quality metrics",
       ],
-      image: "/assets/project-placeholder.jpg",
+      image: "/assets/knowledgepilot.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -99,7 +88,7 @@ export const portfolioData = {
         "Customer segmentation",
         "Optional forecasting and A/B test analysis",
       ],
-      image: "/assets/project-placeholder.jpg",
+      image: "/assets/insight360.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -124,7 +113,7 @@ export const portfolioData = {
         "Retry and failure handling",
         "Pipeline logs and documentation",
       ],
-      image: "/assets/project-placeholder.jpg",
+      image: "/assets/streamforge.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -149,7 +138,7 @@ export const portfolioData = {
         "Model explainability",
         "Prediction API",
       ],
-      image: "/assets/project-placeholder.jpg",
+      image: "/assets/churnbeacon.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -174,7 +163,7 @@ export const portfolioData = {
         "Database migrations",
         "API documentation and automated tests",
       ],
-      image: "/assets/project-placeholder.jpg",
+      image: "/assets/taskharbor.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
@@ -199,7 +188,7 @@ export const portfolioData = {
         "RAID log (Risks, Assumptions, Issues, Dependencies)",
         "Stakeholder communication plan & KPI dashboard",
       ],
-      image: "/assets/project-placeholder.jpg",
+      image: "/assets/projectflow.jpg",
       links: {
         github: "https://github.com/Motheeswaran-K",
         demo: "",
